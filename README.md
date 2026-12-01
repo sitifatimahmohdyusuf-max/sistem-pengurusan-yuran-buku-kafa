@@ -13,12 +13,18 @@ npm start
 
 Buka `http://localhost:3000`.
 
-## Log masuk awal
+## Akaun pentadbir
 
-- Nama pengguna: `admin`
-- Kata laluan kali pertama: `TukarSega11`
+- Nama pengguna lalai: `SRARTADRIJIAH`
+- Kata laluan lalai: `FATIMAH25#`
 
-Tetapkan `ADMIN_PASSWORD` sebelum permulaan pertama untuk menggantikan kata laluan lalai. Selepas log masuk pertama, tambah akaun pengguna mengikut peranan. Jangan dedahkan aplikasi kepada rangkaian awam dengan kata laluan lalai.
+Akaun ini digunakan apabila pangkalan data dibuka atau migrasi dijalankan. Anda boleh menetapkan nilai rahsia melalui pemboleh ubah persekitaran:
+
+```bash
+ADMIN_USERNAME=SRARTADRIJIAH ADMIN_PASSWORD='FATIMAH25#' npm start
+```
+
+Untuk penggunaan awam atau pelayan sebenar, pertimbangkan repo peribadi dan tetapkan kata laluan melalui pemboleh ubah persekitaran hos, bukan dalam kod sumber.
 
 ## Fungsi
 
@@ -31,4 +37,4 @@ Tetapkan `ADMIN_PASSWORD` sebelum permulaan pertama untuk menggantikan kata lalu
 - Guru hanya boleh mengakses kelas tugasan; pembatalan transaksi tidak memadam rekod asal.
 - Sandaran SQLite boleh dimuat turun oleh pentadbir.
 
-Pangkalan data disimpan dalam `kafa.db`. Untuk pelayan sebenar, tetapkan `SESSION_SECRET`/`ADMIN_PASSWORD`, gunakan HTTPS, hadkan akses rangkaian, dan jadualkan salinan sandaran luar pelayan.
+Pangkalan data disimpan dalam `kafa.db`. Untuk pelayan sebenar, gunakan HTTPS, hadkan akses rangkaian, dan jadualkan salinan sandaran luar pelayan.
